@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "rn_skia_sprite_eas",
+    "slug": "rn_skia_sprite_eas",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "b6fc8c22-9f7d-4e76-8aac-4515eecb83a4"
+      }
+    }
+  }
+}
