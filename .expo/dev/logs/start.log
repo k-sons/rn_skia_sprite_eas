@@ -1,0 +1,304 @@
+{"_e":"root:init","_t":1779988235293,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1779988235294,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779988235297,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779988235993,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779988236625,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779988237211,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1779988525144,"id":"1","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1779988525145,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779988525150,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779988525839,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1779988525940,"id":"1","progress":0.17361111111111113,"total":12,"current":5}
+{"_e":"metro:bundling:progress","_t":1779988526160,"id":"1","progress":0.25,"total":12,"current":6}
+{"_e":"metro:bundling:progress","_t":1779988526261,"id":"1","progress":0.34027777777777785,"total":12,"current":7}
+{"_e":"metro:bundling:progress","_t":1779988526499,"id":"1","progress":0.4444444444444444,"total":12,"current":8}
+{"_e":"metro:bundling:progress","_t":1779988526599,"id":"1","progress":0.4444444444444444,"total":56,"current":22}
+{"_e":"metro:bundling:progress","_t":1779988526702,"id":"1","progress":0.4444444444444444,"total":63,"current":41}
+{"_e":"metro:bundling:progress","_t":1779988526804,"id":"1","progress":0.4444444444444444,"total":170,"current":61}
+{"_e":"metro:bundling:progress","_t":1779988526914,"id":"1","progress":0.4444444444444444,"total":192,"current":80}
+{"_e":"metro:bundling:progress","_t":1779988527015,"id":"1","progress":0.4444444444444444,"total":201,"current":86}
+{"_e":"metro:bundling:progress","_t":1779988527118,"id":"1","progress":0.4444444444444444,"total":210,"current":97}
+{"_e":"metro:bundling:progress","_t":1779988527219,"id":"1","progress":0.4444444444444444,"total":227,"current":104}
+{"_e":"metro:bundling:progress","_t":1779988527319,"id":"1","progress":0.4444444444444444,"total":258,"current":124}
+{"_e":"metro:bundling:progress","_t":1779988527419,"id":"1","progress":0.4444444444444444,"total":278,"current":151}
+{"_e":"metro:bundling:progress","_t":1779988527520,"id":"1","progress":0.4444444444444444,"total":296,"current":181}
+{"_e":"metro:bundling:progress","_t":1779988527620,"id":"1","progress":0.4444444444444444,"total":337,"current":211}
+{"_e":"metro:bundling:progress","_t":1779988527720,"id":"1","progress":0.4444444444444444,"total":363,"current":239}
+{"_e":"metro:bundling:progress","_t":1779988527821,"id":"1","progress":0.4444444444444444,"total":400,"current":264}
+{"_e":"metro:bundling:progress","_t":1779988527921,"id":"1","progress":0.4815322298890733,"total":428,"current":297}
+{"_e":"metro:bundling:progress","_t":1779988528021,"id":"1","progress":0.5125258264462811,"total":440,"current":315}
+{"_e":"metro:bundling:progress","_t":1779988528121,"id":"1","progress":0.5155302299537458,"total":461,"current":331}
+{"_e":"metro:bundling:progress","_t":1779988528222,"id":"1","progress":0.5899547306473518,"total":470,"current":361}
+{"_e":"metro:bundling:progress","_t":1779988528322,"id":"1","progress":0.6400000000000001,"total":480,"current":384}
+{"_e":"metro:bundling:progress","_t":1779988528422,"id":"1","progress":0.7170265348595214,"total":496,"current":420}
+{"_e":"metro:bundling:progress","_t":1779988528523,"id":"1","progress":0.7955658655015226,"total":509,"current":454}
+{"_e":"metro:bundling:progress","_t":1779988528624,"id":"1","progress":0.8236418654325383,"total":530,"current":481}
+{"_e":"metro:bundling:progress","_t":1779988528723,"id":"1","progress":0.8717987851408686,"total":543,"current":507}
+{"_e":"metro:bundling:progress","_t":1779988528823,"id":"1","progress":0.8717987851408686,"total":559,"current":520}
+{"_e":"metro:bundling:progress","_t":1779988528923,"id":"1","progress":0.8817668054729326,"total":574,"current":539}
+{"_e":"metro:bundling:progress","_t":1779988529023,"id":"1","progress":0.9287766114526564,"total":579,"current":558}
+{"_e":"metro:bundling:progress","_t":1779988529124,"id":"1","progress":0.9696732109039233,"total":589,"current":580}
+{"_e":"metro:bundling:progress","_t":1779988529223,"id":"1","progress":0.9932203585254279,"total":589,"current":587}
+{"_e":"metro:bundling:progress","_t":1779988529876,"id":"1","progress":0.996607296762087,"total":589,"current":588}
+{"_e":"metro:bundling:progress","_t":1779988529976,"id":"1","progress":0.996607296762087,"total":611,"current":595}
+{"_e":"metro:bundling:progress","_t":1779988530076,"id":"1","progress":0.996607296762087,"total":664,"current":634}
+{"_e":"metro:bundling:progress","_t":1779988530176,"id":"1","progress":0.996607296762087,"total":676,"current":656}
+{"_e":"metro:bundling:progress","_t":1779988530277,"id":"1","progress":0.9970695986446625,"total":682,"current":681}
+{"_e":"metro:bundling:progress","_t":1779988531153,"id":"1","progress":0.999,"total":682,"current":682}
+{"_e":"metro:bundling:progress","_t":1779988531254,"id":"1","progress":0.999,"total":693,"current":693}
+{"_e":"metro:bundling:done","_t":1779988531474,"id":"1","total":693,"ms":6329.822124}
+{"_e":"metro:bundling:started","_t":1779988537597,"id":"2","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1779988537598,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1779988537634,"id":"2","total":1,"ms":36.6226}
+{"_e":"metro:client_log","_t":1779989062715,"level":"error","data":["[Error: Exception in HostFunction: Image node could not resolve image dimension props.]"]}
+{"_e":"metro:client_log","_t":1779989062754,"level":"error","data":["[Error: Exception in HostFunction: Image node could not resolve image dimension props.]"]}
+{"_e":"root:init","_t":1780012319122,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780012319123,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780012319127,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780012319791,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780012320554,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780012321121,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"root:init","_t":1780012633340,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780012633341,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780012633344,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780012633882,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780012634363,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780012634907,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780012638932,"id":"1","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780012638932,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780012638937,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780012639634,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780012639737,"id":"1","progress":0.07438016528925619,"total":11,"current":3}
+{"_e":"metro:bundling:progress","_t":1780012639837,"id":"1","progress":0.07438016528925619,"total":43,"current":10}
+{"_e":"metro:bundling:progress","_t":1780012639939,"id":"1","progress":0.10662224073302788,"total":49,"current":16}
+{"_e":"metro:bundling:progress","_t":1780012640038,"id":"1","progress":0.32653061224489793,"total":49,"current":28}
+{"_e":"metro:bundling:progress","_t":1780012640142,"id":"1","progress":0.33208848032174665,"total":59,"current":34}
+{"_e":"metro:bundling:progress","_t":1780012640243,"id":"1","progress":0.5136111111111111,"total":60,"current":43}
+{"_e":"metro:bundling:progress","_t":1780012640344,"id":"1","progress":0.5746618106139438,"total":62,"current":47}
+{"_e":"metro:bundling:progress","_t":1780012640395,"id":"1","progress":0.5993756503642039,"total":62,"current":48}
+{"_e":"metro:bundling:progress","_t":1780012640496,"id":"1","progress":0.765625,"total":72,"current":63}
+{"_e":"metro:bundling:progress","_t":1780012640598,"id":"1","progress":0.765625,"total":110,"current":84}
+{"_e":"metro:bundling:progress","_t":1780012640698,"id":"1","progress":0.765625,"total":161,"current":102}
+{"_e":"metro:bundling:progress","_t":1780012640799,"id":"1","progress":0.765625,"total":176,"current":112}
+{"_e":"metro:bundling:progress","_t":1780012640900,"id":"1","progress":0.765625,"total":218,"current":122}
+{"_e":"metro:bundling:progress","_t":1780012641001,"id":"1","progress":0.765625,"total":230,"current":132}
+{"_e":"metro:bundling:progress","_t":1780012641102,"id":"1","progress":0.765625,"total":259,"current":138}
+{"_e":"metro:bundling:progress","_t":1780012641202,"id":"1","progress":0.765625,"total":260,"current":140}
+{"_e":"metro:bundling:progress","_t":1780012641310,"id":"1","progress":0.765625,"total":264,"current":148}
+{"_e":"metro:bundling:progress","_t":1780012641410,"id":"1","progress":0.765625,"total":271,"current":151}
+{"_e":"metro:bundling:progress","_t":1780012641511,"id":"1","progress":0.765625,"total":284,"current":163}
+{"_e":"metro:bundling:progress","_t":1780012641614,"id":"1","progress":0.765625,"total":360,"current":182}
+{"_e":"metro:bundling:progress","_t":1780012641715,"id":"1","progress":0.765625,"total":379,"current":198}
+{"_e":"metro:bundling:progress","_t":1780012641815,"id":"1","progress":0.765625,"total":386,"current":210}
+{"_e":"metro:bundling:progress","_t":1780012641916,"id":"1","progress":0.765625,"total":423,"current":230}
+{"_e":"metro:bundling:progress","_t":1780012642017,"id":"1","progress":0.765625,"total":425,"current":235}
+{"_e":"metro:bundling:progress","_t":1780012642117,"id":"1","progress":0.765625,"total":426,"current":241}
+{"_e":"metro:bundling:progress","_t":1780012642233,"id":"1","progress":0.765625,"total":446,"current":247}
+{"_e":"metro:bundling:progress","_t":1780012642334,"id":"1","progress":0.765625,"total":449,"current":258}
+{"_e":"metro:bundling:progress","_t":1780012642433,"id":"1","progress":0.765625,"total":472,"current":279}
+{"_e":"metro:bundling:progress","_t":1780012642534,"id":"1","progress":0.765625,"total":528,"current":306}
+{"_e":"metro:bundling:progress","_t":1780012642633,"id":"1","progress":0.765625,"total":536,"current":321}
+{"_e":"metro:bundling:progress","_t":1780012642733,"id":"1","progress":0.765625,"total":584,"current":358}
+{"_e":"metro:bundling:progress","_t":1780012642837,"id":"1","progress":0.765625,"total":586,"current":365}
+{"_e":"metro:bundling:progress","_t":1780012642937,"id":"1","progress":0.765625,"total":587,"current":374}
+{"_e":"metro:bundling:progress","_t":1780012643037,"id":"1","progress":0.765625,"total":599,"current":385}
+{"_e":"metro:bundling:progress","_t":1780012643138,"id":"1","progress":0.765625,"total":611,"current":412}
+{"_e":"metro:bundling:progress","_t":1780012643244,"id":"1","progress":0.765625,"total":623,"current":428}
+{"_e":"metro:bundling:progress","_t":1780012643345,"id":"1","progress":0.765625,"total":623,"current":431}
+{"_e":"metro:bundling:progress","_t":1780012643444,"id":"1","progress":0.765625,"total":623,"current":436}
+{"_e":"metro:bundling:progress","_t":1780012643548,"id":"1","progress":0.765625,"total":623,"current":446}
+{"_e":"metro:bundling:progress","_t":1780012643647,"id":"1","progress":0.765625,"total":628,"current":458}
+{"_e":"metro:bundling:progress","_t":1780012643819,"id":"1","progress":0.765625,"total":663,"current":467}
+{"_e":"metro:bundling:progress","_t":1780012643919,"id":"1","progress":0.765625,"total":666,"current":528}
+{"_e":"metro:bundling:progress","_t":1780012644020,"id":"1","progress":0.765625,"total":674,"current":582}
+{"_e":"metro:bundling:progress","_t":1780012644121,"id":"1","progress":0.765625,"total":694,"current":600}
+{"_e":"metro:bundling:progress","_t":1780012644222,"id":"1","progress":0.765625,"total":695,"current":607}
+{"_e":"metro:bundling:progress","_t":1780012644321,"id":"1","progress":0.765625,"total":708,"current":616}
+{"_e":"metro:bundling:progress","_t":1780012644421,"id":"1","progress":0.765625,"total":712,"current":621}
+{"_e":"metro:bundling:progress","_t":1780012644521,"id":"1","progress":0.77983232708139,"total":727,"current":642}
+{"_e":"metro:bundling:progress","_t":1780012644621,"id":"1","progress":0.81,"total":740,"current":666}
+{"_e":"metro:bundling:progress","_t":1780012644723,"id":"1","progress":0.817576690708937,"total":762,"current":689}
+{"_e":"metro:bundling:progress","_t":1780012644823,"id":"1","progress":0.838695334102929,"total":772,"current":707}
+{"_e":"metro:bundling:progress","_t":1780012644924,"id":"1","progress":0.838695334102929,"total":789,"current":719}
+{"_e":"metro:bundling:progress","_t":1780012645025,"id":"1","progress":0.8493801154262316,"total":791,"current":729}
+{"_e":"metro:bundling:progress","_t":1780012645124,"id":"1","progress":0.896624637794659,"total":791,"current":749}
+{"_e":"metro:bundling:progress","_t":1780012645224,"id":"1","progress":0.896624637794659,"total":824,"current":780}
+{"_e":"metro:bundling:progress","_t":1780012645327,"id":"1","progress":0.9140450008745155,"total":842,"current":805}
+{"_e":"metro:bundling:progress","_t":1780012645428,"id":"1","progress":0.9300052847139648,"total":870,"current":839}
+{"_e":"metro:bundling:progress","_t":1780012645528,"id":"1","progress":0.9977181981193052,"total":876,"current":875}
+{"_e":"metro:bundling:progress","_t":1780012645790,"id":"1","progress":0.999,"total":876,"current":876}
+{"_e":"metro:bundling:progress","_t":1780012645890,"id":"1","progress":0.999,"total":878,"current":878}
+{"_e":"metro:bundling:done","_t":1780012645949,"id":"1","total":878,"ms":7016.861016}
+{"_e":"metro:client_log","_t":1780012646254,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780012646255,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780012646255,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780012646256,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780012711061,"id":"3","platform":"web","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1780012711061,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780012711111,"id":"3","total":1,"ms":49.950442}
+{"_e":"metro:client_log","_t":1780012711409,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780012711409,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780012711411,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780012711411,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"root:init","_t":1780012956378,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780012956380,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780012956383,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780012956917,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780012957424,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780012958027,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780012958924,"id":"1","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780012958925,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780012958929,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780012959584,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780012959684,"id":"1","progress":0.09972299168975068,"total":209,"current":66}
+{"_e":"metro:bundling:progress","_t":1780012959784,"id":"1","progress":0.2413050169282856,"total":399,"current":196}
+{"_e":"metro:bundling:progress","_t":1780012959886,"id":"1","progress":0.4276888447216868,"total":578,"current":378}
+{"_e":"metro:bundling:progress","_t":1780012959987,"id":"1","progress":0.7172805622583663,"total":699,"current":592}
+{"_e":"metro:bundling:progress","_t":1780012960086,"id":"1","progress":0.890847296982881,"total":837,"current":790}
+{"_e":"metro:bundling:progress","_t":1780012960187,"id":"1","progress":0.9977311408328942,"total":881,"current":880}
+{"_e":"metro:bundling:progress","_t":1780012960286,"id":"1","progress":0.9977337117764719,"total":882,"current":881}
+{"_e":"metro:bundling:progress","_t":1780012960963,"id":"1","progress":0.999,"total":882,"current":882}
+{"_e":"metro:bundling:done","_t":1780012961081,"id":"1","total":882,"ms":2156.683055}
+{"_e":"metro:client_log","_t":1780012961377,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780012961377,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780012961529,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780012961542,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780012972446,"id":"4","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780012972446,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780012972483,"id":"4","total":1,"ms":36.886918}
+{"_e":"metro:client_log","_t":1780012972675,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780012972675,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780012972808,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780012972809,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780012998185,"id":"7","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780012998185,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780012998224,"id":"7","total":1,"ms":38.618641}
+{"_e":"metro:client_log","_t":1780012998426,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780012998427,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780012998556,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780012998560,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780012999922,"id":"a","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780012999923,"id":"a","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780012999960,"id":"a","total":1,"ms":37.466225}
+{"_e":"metro:client_log","_t":1780013000149,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013000149,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013000276,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013000278,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013000801,"id":"d","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013000801,"id":"d","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780013000838,"id":"d","total":1,"ms":36.316988}
+{"_e":"metro:client_log","_t":1780013001029,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013001029,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013001159,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013001161,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013041175,"id":"h","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:started","_t":1780013131217,"id":"i","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:client_log","_t":1780013131246,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013179488,"id":"j","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013179488,"id":"j","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780013179537,"id":"j","total":1,"ms":48.764686}
+{"_e":"metro:bundling:started","_t":1780013179781,"id":"l","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780013179943,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013179943,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013180158,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013180172,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013181614,"id":"o","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013181614,"id":"o","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780013181653,"id":"o","total":1,"ms":39.018149}
+{"_e":"metro:bundling:started","_t":1780013181919,"id":"q","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780013182081,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013182081,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013182223,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013182234,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"root:init","_t":1780013195951,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780013195952,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780013195956,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780013196494,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780013196972,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780013197552,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780013198486,"id":"1","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013198486,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780013198494,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780013198595,"id":"1","progress":0.30250000000000005,"total":140,"current":77}
+{"_e":"metro:bundling:progress","_t":1780013198695,"id":"1","progress":0.30250000000000005,"total":394,"current":195}
+{"_e":"metro:bundling:progress","_t":1780013198811,"id":"1","progress":0.5651817602040816,"total":560,"current":421}
+{"_e":"metro:bundling:progress","_t":1780013198911,"id":"1","progress":0.8016200892669587,"total":707,"current":633}
+{"_e":"metro:bundling:progress","_t":1780013199011,"id":"1","progress":0.9101598625974369,"total":783,"current":747}
+{"_e":"metro:bundling:done","_t":1780013199131,"id":"1","total":783,"ms":644.587681}
+{"_e":"metro:bundling:started","_t":1780013199380,"id":"3","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780013199539,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013199539,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013199962,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013199975,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013203496,"id":"6","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013203496,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780013203540,"id":"6","total":1,"ms":43.939994}
+{"_e":"metro:bundling:started","_t":1780013203794,"id":"8","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780013203946,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780013203946,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780013204102,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780013204115,"level":"warn","data":["An error occurred in the <App> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:bundling:started","_t":1780013323960,"id":"b","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:started","_t":1780013323994,"id":"c","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780013323994,"id":"c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780013324020,"id":"c","total":1,"ms":25.265342}
+{"_e":"metro:bundling:started","_t":1780013324158,"id":"e","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780013324215,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:bundling:started","_t":1780013324398,"id":"h","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780013324399,"id":"h","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780013324408,"id":"h","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780013324507,"id":"h","progress":0.10562500000000001,"total":160,"current":52}
+{"_e":"metro:bundling:progress","_t":1780013324607,"id":"h","progress":0.13814707494713763,"total":226,"current":84}
+{"_e":"metro:bundling:progress","_t":1780013324707,"id":"h","progress":0.2801183562211474,"total":393,"current":208}
+{"_e":"metro:bundling:progress","_t":1780013324808,"id":"h","progress":0.5184,"total":475,"current":342}
+{"_e":"metro:bundling:progress","_t":1780013324909,"id":"h","progress":0.7301427790231934,"total":591,"current":505}
+{"_e":"metro:bundling:progress","_t":1780013325009,"id":"h","progress":0.8919753086419753,"total":684,"current":646}
+{"_e":"metro:bundling:done","_t":1780013325113,"id":"h","total":684,"ms":714.591622}
+{"_e":"metro:client_log","_t":1780013325362,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:bundling:started","_t":1780013325369,"id":"i","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:client_log","_t":1780013325421,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1780014129578,"id":"k","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780014129578,"id":"k","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780014129597,"id":"k","total":1,"ms":19.154851}
+{"_e":"metro:bundling:started","_t":1780014129706,"id":"m","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780014129758,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:bundling:started","_t":1780014129956,"id":"p","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780014129956,"id":"p","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780014129979,"id":"p","total":1,"ms":23.60965}
+{"_e":"metro:client_log","_t":1780014130251,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:bundling:started","_t":1780014130256,"id":"q","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:client_log","_t":1780014130319,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1780014320418,"id":"s","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:started","_t":1780021410992,"id":"u","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780021410993,"id":"u","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780021411027,"id":"u","total":1,"ms":34.870264}
+{"_e":"metro:bundling:started","_t":1780021411172,"id":"w","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:client_log","_t":1780021411229,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:bundling:started","_t":1780021411629,"id":"z","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780021411630,"id":"z","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780021411672,"id":"z","total":1,"ms":42.294646}
+{"_e":"metro:client_log","_t":1780021412094,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:bundling:started","_t":1780021412098,"id":"10","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:client_log","_t":1780021412201,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1780029693878,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780029693879,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780029693883,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780029694458,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780029695070,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780029695653,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780029697132,"id":"1","platform":"web","environment":null,"entry":"index.web.js"}
+{"_e":"metro:bundling:progress","_t":1780029697133,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780029697137,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780029697237,"id":"1","progress":0.591715976331361,"total":65,"current":50}
+{"_e":"metro:bundling:progress","_t":1780029697337,"id":"1","progress":0.7809626825310979,"total":215,"current":190}
+{"_e":"metro:bundling:done","_t":1780029697436,"id":"1","total":215,"ms":304.257752}
+{"_e":"metro:client_log","_t":1780029697540,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:bundling:started","_t":1780029697618,"id":"4","platform":"web","environment":null,"entry":"App.js"}
+{"_e":"metro:bundling:progress","_t":1780029697618,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780029697619,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780029697719,"id":"4","progress":0.28738441917313207,"total":291,"current":156}
+{"_e":"metro:bundling:progress","_t":1780029697819,"id":"4","progress":0.5292028708428377,"total":477,"current":347}
+{"_e":"metro:bundling:progress","_t":1780029697923,"id":"4","progress":0.8456901810361762,"total":622,"current":572}
+{"_e":"metro:bundling:done","_t":1780029698054,"id":"4","total":622,"ms":436.020018}
+{"_e":"metro:client_log","_t":1780029698217,"level":"warn","data":["[Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device."]}
+{"_e":"metro:client_log","_t":1780029698263,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
